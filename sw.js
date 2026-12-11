@@ -1,6 +1,6 @@
 // Offline support for the Etnografik globus.
 // Change VERSION after every update of globe.html so phones download the new copy.
-const VERSION = 'globus-v38-1';
+const VERSION = 'globus-v66-1';
 const CORE = [
   './',
   'index.html',
