@@ -530,6 +530,20 @@ body.th_cool #nc,body.th_cool #g{filter:hue-rotate(-25deg) saturate(1.1)}
 
 .sht small{color:var(--mut)}.shit{border-color:var(--line)}#panel select,#panel input[type=text],#panel input[type=search],#panel input:not([type]),#panel input[type=number]{background:var(--bg);color:var(--ink);border-color:var(--line)}
 
+#aiw{position:fixed;left:50%;bottom:0;transform:translate(-50%,105%);width:min(560px,100vw);height:min(78vh,640px);z-index:60;background:var(--card,var(--bg));color:var(--ink);border:1px solid var(--line);border-radius:16px 16px 0 0;box-shadow:0 -8px 30px #0005;display:flex;flex-direction:column;transition:transform .25s ease;visibility:hidden}
+#aiw.on{transform:translate(-50%,0);visibility:visible}
+.aih{display:flex;align-items:center;gap:6px;padding:12px 14px;border-bottom:1px solid var(--line)}.aih span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
+#aix{border:0;background:none;color:var(--ink);font-size:20px;min-width:44px;min-height:44px;cursor:pointer}
+#aim{flex:1;overflow-y:auto;padding:12px 14px;display:flex;flex-direction:column;gap:10px;-webkit-overflow-scrolling:touch}
+.aib{max-width:88%;padding:10px 12px;border-radius:14px;line-height:1.45;font-size:15px}.aib.u{align-self:flex-end;background:#2f6fde;color:#fff;border-bottom-right-radius:4px}
+.aib.a{align-self:flex-start;background:var(--bg);border:1px solid var(--line);border-bottom-left-radius:4px}.aib.err{border-color:#d4401f}.aib.wait{animation:aipl 1s infinite alternate}.aib small{display:block;margin-top:6px}
+@keyframes aipl{to{opacity:.4}}
+.aisug{display:flex;flex-direction:column;gap:6px}.aisug button{text-align:left;padding:9px 12px;border-radius:12px;border:1px solid var(--line);background:none;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+#aif{display:flex;gap:8px;padding:10px 12px 4px;border-top:1px solid var(--line)}#aiq{flex:1;resize:none;font:inherit;font-size:16px;padding:9px 11px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+#ais{min-width:48px;border:0;border-radius:12px;background:#2f6fde;color:#fff;font-size:18px;cursor:pointer}
+.aifoot{font-size:12px;margin:2px 14px calc(8px + env(safe-area-inset-bottom))}
+.aibtn{margin-left:6px}
+
 /* v80: контраст */
 #zleg .mut,#stage .mut,.legend .mut{color:#b6c0d8}
 .cta{background:#d4401f}
@@ -659,6 +673,20 @@ body.th_viv #nc,body.th_viv #g{filter:saturate(1.45) contrast(1.05)}
 body.th_cool #nc,body.th_cool #g{filter:hue-rotate(-25deg) saturate(1.1)}
 
 .sht small{color:var(--mut)}.shit{border-color:var(--line)}#panel select,#panel input[type=text],#panel input[type=search],#panel input:not([type]),#panel input[type=number]{background:var(--bg);color:var(--ink);border-color:var(--line)}
+
+#aiw{position:fixed;left:50%;bottom:0;transform:translate(-50%,105%);width:min(560px,100vw);height:min(78vh,640px);z-index:60;background:var(--card,var(--bg));color:var(--ink);border:1px solid var(--line);border-radius:16px 16px 0 0;box-shadow:0 -8px 30px #0005;display:flex;flex-direction:column;transition:transform .25s ease;visibility:hidden}
+#aiw.on{transform:translate(-50%,0);visibility:visible}
+.aih{display:flex;align-items:center;gap:6px;padding:12px 14px;border-bottom:1px solid var(--line)}.aih span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
+#aix{border:0;background:none;color:var(--ink);font-size:20px;min-width:44px;min-height:44px;cursor:pointer}
+#aim{flex:1;overflow-y:auto;padding:12px 14px;display:flex;flex-direction:column;gap:10px;-webkit-overflow-scrolling:touch}
+.aib{max-width:88%;padding:10px 12px;border-radius:14px;line-height:1.45;font-size:15px}.aib.u{align-self:flex-end;background:#2f6fde;color:#fff;border-bottom-right-radius:4px}
+.aib.a{align-self:flex-start;background:var(--bg);border:1px solid var(--line);border-bottom-left-radius:4px}.aib.err{border-color:#d4401f}.aib.wait{animation:aipl 1s infinite alternate}.aib small{display:block;margin-top:6px}
+@keyframes aipl{to{opacity:.4}}
+.aisug{display:flex;flex-direction:column;gap:6px}.aisug button{text-align:left;padding:9px 12px;border-radius:12px;border:1px solid var(--line);background:none;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+#aif{display:flex;gap:8px;padding:10px 12px 4px;border-top:1px solid var(--line)}#aiq{flex:1;resize:none;font:inherit;font-size:16px;padding:9px 11px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+#ais{min-width:48px;border:0;border-radius:12px;background:#2f6fde;color:#fff;font-size:18px;cursor:pointer}
+.aifoot{font-size:12px;margin:2px 14px calc(8px + env(safe-area-inset-bottom))}
+.aibtn{margin-left:6px}
 
 /* v80: контраст */
 #zleg .mut,#stage .mut,.legend .mut{color:#b6c0d8}
@@ -13823,6 +13851,27 @@ DW.badgir=DW.adobe+`<rect class="w" x="98" y="12" width="24" height="30"/><path 
 const dw=t=>`<svg class="dwg" viewBox="0 0 160 100" aria-hidden="true"><ellipse class="s" cx="80" cy="88" rx="70" ry="6"/><g fill="none">${DW[t]||DW.adobe}</g></svg>`;
 
 /* ---------- глобус ---------- */
+/* v86: ИИ-помощник (Supabase Edge Function globe-ai → Gemini) */
+const AI={h:[],busy:false};
+function aiEsc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function aiMd(s){return aiEsc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/^\s*[\*\-]\s+/gm,'• ').replace(/^#+\s*(.+)$/gm,'<b>$1</b>').replace(/\n/g,'<br>')}
+function aiCtx(){if(mode!=='atlas'||view.k!=='people')return {n:'',c:''};const h=panel.querySelector('h2');const c=panel.cloneNode(true);c.querySelectorAll('button,script,style').forEach(x=>x.remove());return {n:h?h.textContent.trim():'',c:c.innerText.replace(/\n{2,}/g,'\n').slice(0,3200)}}
+function aiOpen(){let w=document.getElementById('aiw');if(!w){w=document.createElement('div');w.id='aiw';w.setAttribute('role','dialog');w.innerHTML=`<div class="aih"><b>🤖 ${LT('ИИ-помощник','SI-yordamchi')}</b><span id="aiwho" class="mut"></span><button id="aix" aria-label="${LT('Закрыть','Yopish')}">✕</button></div><div id="aim" aria-live="polite"></div><form id="aif"><textarea id="aiq" rows="2" maxlength="800" placeholder="${LT('Ваш вопрос об этом народе или об этнологии…','Ushbu xalq yoki etnologiya haqida savolingiz…')}"></textarea><button id="ais" type="submit">➤</button></form><p class="aifoot mut">${LT('ИИ может ошибаться — проверяйте по источникам. 20 вопросов в день.','SI xato qilishi mumkin — manbalar bilan tekshiring. Kuniga 20 ta savol.')}</p>`;document.body.appendChild(w)}
+ const x=aiCtx();AI.ctx=x;document.getElementById('aiwho').textContent=x.n?' · '+x.n:'';
+ const m=document.getElementById('aim');if(!m.children.length){const sug=x.n?[LT(`Откуда произошли ${x.n}?`,`${x.n} qayerdan kelib chiqqan?`),LT('Какие у них главные обряды?','Ularning asosiy marosimlari qanday?'),LT('Какие исследователи их изучали?','Ularni qaysi tadqiqotchilar oʻrgangan?')]:[LT('Чем этнос отличается от нации?','Etnos millatdan nimasi bilan farq qiladi?'),LT('Что такое хозяйственно-культурный тип?','Xoʻjalik-madaniy tip nima?'),LT('Как возник узбекский народ?','Oʻzbek xalqi qanday shakllangan?')];m.innerHTML=`<div class="aib a">${LT('Задайте вопрос — я отвечу, опираясь на карточку атласа и научные данные.','Savol bering — atlas kartochkasi va ilmiy maʼlumotlarga tayanib javob beraman.')}</div><div class="aisug">${sug.map(s=>`<button type="button" data-aisug="${aiEsc(s)}">${aiEsc(s)}</button>`).join('')}</div>`}
+ w.classList.add('on');setTimeout(()=>{const q=document.getElementById('aiq');q&&q.focus({preventScroll:true})},50)}
+async function aiAsk(q){if(AI.busy||!q.trim())return;AI.busy=true;const m=document.getElementById('aim');m.querySelector('.aisug')?.remove();
+ m.insertAdjacentHTML('beforeend',`<div class="aib u">${aiEsc(q)}</div><div class="aib a wait">…</div>`);m.scrollTop=m.scrollHeight;const wt=m.lastElementChild;
+ const ctx=AI.ctx&&AI.ctx.c?(AI.ctx.n+'\n'+AI.ctx.c):'';let txt,ok=false;
+ try{const r=await fetch(SBU+'/functions/v1/globe-ai',{method:'POST',headers:{'Content-Type':'application/json',apikey:SBK},body:JSON.stringify({q,id:rkMe().id,lang:LANG==='uz'?'uz':'ru',ctx,hist:AI.h.slice(-6)})});const d=await r.json().catch(()=>({}));
+  if(d.a){ok=true;txt=d.a;AI.h.push({r:'u',t:q},{r:'a',t:d.a});if(typeof d.left==='number')txt+=`\n\n_${d.left}_`}
+  else txt={limit:LT('Лимит на сегодня исчерпан (20 вопросов). Приходите завтра!','Bugungi limit tugadi (20 ta savol). Ertaga keling!'),total:LT('Помощник сегодня перегружен — общий дневной лимит исчерпан. Попробуйте завтра.','Yordamchi bugun band — umumiy kunlik limit tugadi. Ertaga urinib koʻring.'),busy:LT('Слишком много вопросов за минуту. Подождите минуту и повторите.','Bir daqiqada savollar juda koʻp. Bir daqiqa kutib, qayta urining.'),nokey:LT('Помощник ещё не подключён преподавателем.','Yordamchi hali oʻqituvchi tomonidan ulanmagan.')}[d.err]||LT('Не удалось получить ответ. Попробуйте ещё раз.','Javob olinmadi. Yana urinib koʻring.')}
+ catch(e){txt=navigator.onLine===false?LT('Нет интернета — ИИ работает только онлайн.','Internet yoʻq — SI faqat onlayn ishlaydi.'):LT('Нет связи с сервером ИИ (в предпросмотре Claude внешние запросы закрыты — откройте сайт глобуса).','SI serveri bilan aloqa yoʻq (Claude koʻrinishida tashqi soʻrovlar yopiq — globus saytini oching).')}
+ wt.classList.remove('wait');if(!ok)wt.classList.add('err');let h=aiMd(txt);if(ok)h=h.replace(/<i>|_(\d+)_$/,(s,n)=>n?`<small class="mut">${LT('осталось вопросов сегодня','bugun qolgan savollar')}: ${n}</small>`:s);wt.innerHTML=h;m.scrollTop=wt.offsetTop-8;AI.busy=false}
+document.addEventListener('click',e=>{const t=e.target;if(t.closest('[data-aiopen]')){aiOpen();return}if(t.closest('#aix')){document.getElementById('aiw').classList.remove('on');return}const s=t.closest('[data-aisug]');if(s){aiAsk(s.dataset.aisug)}});
+document.addEventListener('submit',e=>{if(e.target.id!=='aif')return;e.preventDefault();const q=document.getElementById('aiq');const v=q.value;q.value='';aiAsk(v)});
+document.addEventListener('keydown',e=>{if(e.target.id==='aiq'&&e.key==='Enter'&&!e.shiftKey){e.preventDefault();document.getElementById('aif').requestSubmit()}if(e.key==='Escape')document.getElementById('aiw')?.classList.remove('on')});
+const _aiR=render;render=function(){const r=_aiR.apply(this,arguments);try{if(mode==='atlas'){const c=panel.querySelector('.cmpbtn');if(c&&!panel.querySelector('[data-aiopen]'))c.insertAdjacentHTML('afterend',`<button class="cmpbtn aibtn" data-aiopen="1">🤖 ${view.k==='people'?LT('Спросить ИИ об этом народе','Bu xalq haqida SI dan soʻrash'):LT('Спросить ИИ','SI dan soʻrash')}</button>`)}if(mode==='more'){const l=panel.querySelector('.mlist');if(l&&!panel.querySelector('[data-aiopen]'))l.insertAdjacentHTML('afterbegin',`<button class="mcard morec" data-aiopen="1"><i>🤖</i><span><b>${LT('ИИ-помощник','SI-yordamchi')}</b><small>${LT('Ответы на вопросы студентов по этнологии — 20 в день','Talabalar savollariga javoblar — kuniga 20 ta')}</small></span></button>`)}}catch(e){}return r};
 /* v84: на что тратить XP (магазин) и рейтинг участников (Supabase) */
 const SBU='https://jsoatfajqvafsjspbnoq.supabase.co',SBK='sb_publishable_WIn20TeFLSXpp4xjvosK8A_rX3vOIBq';
 async function sbRpc(fn,args){const r=await fetch(SBU+'/rest/v1/rpc/'+fn,{method:'POST',headers:{apikey:SBK,'Content-Type':'application/json'},body:JSON.stringify(args||{})});
