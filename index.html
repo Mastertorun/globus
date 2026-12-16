@@ -37,7 +37,19 @@
 
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () {
-      navigator.serviceWorker.register('sw.js').catch(function () {});
+      navigator.serviceWorker.register('sw.js').then(function (r) { try { r.update(); } catch (e) {} }).catch(function () {});
+    });
+    // A new version was installed while this page was open: offer to reload.
+    var hadCtrl = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      if (!hadCtrl) { hadCtrl = true; return; }
+      if (document.getElementById('upd')) return;
+      var uz = !/^#ru/.test(location.hash) && (document.documentElement.lang !== 'ru');
+      var d = document.createElement('div'); d.id = 'upd';
+      d.style.cssText = 'position:fixed;left:50%;bottom:calc(76px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:99;background:#0e2a47;color:#fff;border-radius:14px;padding:10px 12px;font:600 14px system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.35);display:flex;gap:10px;align-items:center;max-width:92vw';
+      d.innerHTML = '<span>' + (uz ? 'Globusning yangi versiyasi tayyor' : 'Готова новая версия глобуса') + '</span><button style="font:700 14px system-ui;border:0;border-radius:10px;padding:8px 12px;background:#d4401f;color:#fff">' + (uz ? 'Yangilash' : 'Обновить') + '</button>';
+      d.querySelector('button').onclick = function () { location.reload(); };
+      document.body.appendChild(d);
     });
   }
 </script>

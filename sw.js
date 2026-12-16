@@ -1,6 +1,6 @@
 // Offline support for the Etnografik globus.
 // Change VERSION after every update of globe.html so phones download the new copy.
-const VERSION = 'globus-v79-1';
+const VERSION = 'globus-v80-1';
 const CORE = [
   './',
   'index.html',
@@ -14,7 +14,7 @@ const CORE = [
 ];
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(VERSION).then((c) => c.addAll(CORE)).then(() => self.skipWaiting()));
+  event.waitUntil(caches.open(VERSION).then((c) => c.addAll(CORE.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (event) => {
